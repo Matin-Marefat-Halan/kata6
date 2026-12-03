@@ -37,8 +37,8 @@ public class Main {
         System.out.println("Total de personas registradas: " + all.size());
         all.forEach(p -> System.out.println("  - " + p));
 
-        System.out.println("Búsqueda por ID = 2: " + store.load(2).orElse(null));
-        System.out.println("Filtro parametrizado (nombre contiene 'a'): " + store.findByNameContaining("a"));
+        System.out.println("Búsqueda por ID = 6: " + store.load(6).orElse(null));
+        System.out.println("Filtro parametrizado (nombre contiene 'L'): " + store.findByNameContaining("L"));
     }
 
     private static List<Person> samplePeople() {
@@ -47,7 +47,9 @@ public class Main {
                 new Person(2, "Alan Turing", Instant.ofEpochSecond(-1815350400L)),
                 new Person(3, "Grace Hopper", Instant.ofEpochSecond(-1990137600L)),
                 new Person(4, "Margaret Hamilton", Instant.ofEpochSecond(-1053216000L)),
-                new Person(5, "Linus Torvalds", Instant.ofEpochSecond(-31622400L))
+                new Person(5, "Linus Torvalds", Instant.ofEpochSecond(-31622400L)),
+                new Person(6, "Barbara Liskov", Instant.ofEpochSecond(-951523200L)),
+                new Person(7, "Ken Thompson", Instant.ofEpochSecond(-849052800L))
         );
     }
 }
