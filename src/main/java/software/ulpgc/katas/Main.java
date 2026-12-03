@@ -18,6 +18,10 @@ public class Main {
         try (PersonStore sqliteStore = SqlitePersonStore.open(SQLITE_DB);
              PersonStore memoryStore = new InMemoryPersonStore(samplePeople())) {
 
+            Person extraPerson = new Person(8, "Donald Knuth", Instant.ofEpochSecond(-1009065600L));
+            sqliteStore.add(extraPerson);
+            memoryStore.add(extraPerson);
+
             runDemo(sqliteStore, "Adaptador SQLite (" + SQLITE_DB.getPath() + ")");
             runDemo(memoryStore, "Adaptador En Memoria");
 
@@ -37,8 +41,8 @@ public class Main {
         System.out.println("Total de personas registradas: " + all.size());
         all.forEach(p -> System.out.println("  - " + p));
 
-        System.out.println("Búsqueda por ID = 6: " + store.load(6).orElse(null));
-        System.out.println("Filtro parametrizado (nombre contiene 'L'): " + store.findByNameContaining("L"));
+        System.out.println("Búsqueda por ID = 8: " + store.load(8).orElse(null));
+        System.out.println("Filtro parametrizado (nombre contiene 'on'): " + store.findByNameContaining("on"));
     }
 
     private static List<Person> samplePeople() {
