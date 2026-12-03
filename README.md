@@ -1,7 +1,8 @@
 # Kata 6 — Persistencia con SQLite (Puertos y Adaptadores)
 
 **Asignatura:** Ingeniería de Software 2 — Escuela de Ingeniería Informática (ULPGC)  
-**Vídeo explicativo (máx. 7 min):** [Ver vídeo explicativo](AÑADIR_ENLACE_DEL_VIDEO_AQUI)
+**Vídeo explicativo (máx. 7 min):** [Ver vídeo explicativo]
+https://drive.google.com/file/d/1KU-40wdhQ8qIfRp-dnLEMBWKb7M8HDgo/view?usp=drive_link
 
 ---
 
